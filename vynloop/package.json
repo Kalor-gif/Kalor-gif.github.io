@@ -1,0 +1,1 @@
+{"name":"vynloop-android","version":"1.0.0","private":true,"description":"VynLoop mobile video looping app","scripts":{"build":"echo 'Static web app ready'","android:add":"cap add android","android:sync":"cap sync android"},"dependencies":{"@capacitor/android":"^7.4.3","@capacitor/core":"^7.4.3"},"devDependencies":{"@capacitor/cli":"^7.4.3"}}
