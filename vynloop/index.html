@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#090b12"><meta name="description" content="VynLoop — videolarını seç, döngüde oynat."><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css"><title>VynLoop</title></head>
+<body><main class="app">
+<header><div class="brand"><div class="logo">⟳</div><div><h1>Vyn<span>Loop</span></h1><small>YOUR VIDEOS. YOUR LOOP.</small></div></div><button id="addBtn" class="primary">＋ Video ekle</button></header>
+<section class="hero"><div><p class="eyebrow">KİŞİSEL VİDEO OYNATICIN</p><h2>Tekrarın<br><span>ritmini yakala.</span></h2><p class="sub">Videolarını seç. Kesintisiz döngüye al. Kontrol sende.</p></div><div class="orb">⟳</div></section>
+<section class="player-wrap"><div class="player" id="playerShell"><video id="video" playsinline controls></video><div id="empty" class="empty"><div class="playmark">▶</div><b>Oynatmaya hazır</b><span>Galerinden bir video ekle</span></div><div class="player-tag">VYN<span>LOOP</span></div></div>
+<div class="player-controls"><div class="now"><b id="nowTitle">Henüz video seçilmedi</b><span id="nowMeta">Video listene ekle</span></div><button id="loopBtn" class="toggle active" aria-pressed="true">⟳ Döngü açık</button></div></section>
+<section class="library"><div class="section-head"><div><p class="eyebrow">KÜTÜPHANE</p><h3>Videolarım <span id="count">0</span></h3></div><button id="clearBtn" class="quiet">Listeyi temizle</button></div><div id="list" class="list"><div class="empty-library">Henüz video yok. <b>＋ Video ekle</b> ile başla.</div></div></section>
+<footer>VynLoop <span>•</span> Videolar cihazında kalır.</footer></main><input id="fileInput" type="file" accept="video/*" multiple hidden><script src="app.js"></script></body></html>
